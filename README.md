@@ -2,6 +2,8 @@
 
 A [babashka pod](https://github.com/babashka/babashka.pods) for interacting with [sqlite3](https://www.sqlite.org/index.html).
 
+Use [babashka.sqlite](https://github.com/babashka/babashka.sqlite) instead of this pod. It is faster. It requires a babashka build that includes `babashka.ffi`.
+
 Implemented using the Go [go-sqlite3](https://github.com/mattn/go-sqlite3) and [transit](https://github.com/russolsen/transit) libraries.
 
 The `go-sqlite3` build includes the following [features](https://pkg.go.dev/github.com/mattn/go-sqlite3#readme-features): `json1`, `fts5`
